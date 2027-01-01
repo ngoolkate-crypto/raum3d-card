@@ -33,7 +33,9 @@ When a lamp is on at home, it glows in the card too. Tap a room to look inside, 
 
 ## Install
 
-1. Add `ngoolkate-crypto/raum3d-card` in the Marketplace (HACS before Home Assistant 2026.11) as a custom repository, type *Dashboard*, and install it.
+[![Open this repository in the Marketplace of your Home Assistant](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=ngoolkate-crypto&repository=raum3d-card&category=plugin)
+
+1. Press the button above and install the card. Before Home Assistant 2026.11, add `ngoolkate-crypto/raum3d-card` in HACS as a custom repository, type *Dashboard*.
 2. Create your house file (below) and copy it to `/config/www/house.json`.
 3. Add the card, best in a view of type *panel*:
 
@@ -74,6 +76,10 @@ Your house file shows rooms, doors and windows of your home. Keep it out of publ
 - Furniture is rebuilt from simple shapes, not copied from WalkMyPlan.
 - At most 10 glowing lamps per light group.
 - Only U-shaped stairs are converted.
+
+## Made with AI
+
+The code, the texts and the pictures of this project were made with Claude, an AI by Anthropic. It has automated tests and runs in the author's own Home Assistant. Please report anything that looks wrong as an [issue](https://github.com/ngoolkate-crypto/raum3d-card/issues).
 
 ## Development
 

@@ -11,3 +11,8 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
+  hacs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: hacs/action@main
+        with: { category: plugin }

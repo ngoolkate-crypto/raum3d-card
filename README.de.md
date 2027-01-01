@@ -29,7 +29,9 @@ Brennt zu Hause eine Lampe, leuchtet sie auch in der Karte. Tippe einen Raum an,
 
 ## Installieren
 
-1. `ngoolkate-crypto/raum3d-card` im Marketplace (vor Home Assistant 2026.11: HACS) als eigenes Repository vom Typ *Dashboard* hinzufügen und installieren.
+[![Dieses Repository im Marketplace deines Home Assistant öffnen](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=ngoolkate-crypto&repository=raum3d-card&category=plugin)
+
+1. Den Knopf oben drücken und die Karte installieren. Vor Home Assistant 2026.11 `ngoolkate-crypto/raum3d-card` in HACS als eigenes Repository vom Typ *Dashboard* hinzufügen.
 2. Hausdatei erstellen (siehe unten).
 3. Karte einfügen, am besten in eine Ansicht vom Typ *Panel*, und die Hausdaten direkt eintragen:
 
@@ -73,3 +75,7 @@ Die Hausdatei zeigt Räume, Türen und Fenster deines Hauses. Lade sie nicht in 
 - Nur U-förmige Treppen werden umgewandelt.
 
 Kein Bezug zu Home Assistant oder WalkMyPlan. MIT-Lizenz; three.js: MIT, © three.js authors.
+
+## Mit KI gemacht
+
+Code, Texte und Bilder dieses Projekts sind mit Claude entstanden, einer KI von Anthropic. Es gibt automatische Tests, und das Projekt läuft im Home Assistant des Autors. Wenn etwas falsch aussieht, bitte als [Issue](https://github.com/ngoolkate-crypto/raum3d-card/issues) melden.
