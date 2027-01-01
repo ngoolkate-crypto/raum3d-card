@@ -1,0 +1,191 @@
+{
+ "floors": [
+  {
+   "id": "gf",
+   "name": "Flat",
+   "short": "Flat",
+   "plan": "demo-plan.json",
+   "ground": [
+    [
+     -1,
+     -1
+    ],
+    [
+     10,
+     -1
+    ],
+    [
+     10,
+     8
+    ],
+    [
+     -1,
+     8
+    ]
+   ],
+   "rooms": [
+    {
+     "id": "living",
+     "name": "Living room",
+     "at": [
+      2.5,
+      2
+     ],
+     "floor": "wood",
+     "temp": "sensor.living_temperature",
+     "hum": "sensor.living_humidity"
+    },
+    {
+     "id": "bed",
+     "name": "Bedroom",
+     "at": [
+      6.8,
+      2
+     ],
+     "floor": "wood",
+     "wall": "#dfe5dc",
+     "temp": "sensor.bedroom_temperature"
+    },
+    {
+     "id": "kitchen",
+     "name": "Kitchen",
+     "at": [
+      1.8,
+      5.5
+     ],
+     "floor": "tile",
+     "color": "#c9c3b8"
+    },
+    {
+     "id": "bath",
+     "name": "Bath",
+     "at": [
+      7.5,
+      5.5
+     ],
+     "floor": "tile",
+     "color": "#cfd6d8"
+    },
+    {
+     "id": "hall",
+     "name": "Hall",
+     "at": [
+      4.8,
+      5.5
+     ],
+     "floor": "wood"
+    }
+   ],
+   "openings": {
+    "1": {
+     "cover": "cover.living_blind"
+    },
+    "5": {
+     "sensor": "binary_sensor.front_door"
+    }
+   },
+   "devices": [
+    {
+     "e": "light.living_floor_lamp",
+     "room": "living",
+     "k": "floor",
+     "at": [
+      0.5,
+      3.5
+     ],
+     "h": 1.45
+    },
+    {
+     "e": "light.living_shelf",
+     "room": "living",
+     "k": "table",
+     "at": [
+      0.5,
+      0.9
+     ],
+     "h": 0.8
+    },
+    {
+     "e": "climate.living",
+     "room": "living",
+     "k": "climate",
+     "at": [
+      2.5,
+      0.3
+     ],
+     "h": 0.5
+    },
+    {
+     "e": "cover.living_blind",
+     "room": "living",
+     "k": "cover",
+     "at": [
+      3.4,
+      0.2
+     ],
+     "h": 1.5
+    },
+    {
+     "e": "media_player.living_tv",
+     "room": "living",
+     "k": "media",
+     "at": [
+      0.3,
+      2
+     ],
+     "h": 1
+    },
+    {
+     "e": "light.bedside",
+     "room": "bed",
+     "k": "table",
+     "at": [
+      6.1,
+      3.68
+     ],
+     "h": 0.72
+    },
+    {
+     "e": "light.kitchen_table",
+     "room": "kitchen",
+     "k": "point",
+     "at": [
+      1.6,
+      5.1
+     ],
+     "h": 1.64
+    },
+    {
+     "e": "light.hall",
+     "room": "hall",
+     "k": "spot",
+     "at": [
+      4.8,
+      5.5
+     ],
+     "h": 2.3
+    },
+    {
+     "e": "binary_sensor.front_door",
+     "room": "hall",
+     "k": "contact",
+     "at": [
+      4.8,
+      6.9
+     ],
+     "h": 2.2
+    },
+    {
+     "e": "binary_sensor.bath_leak",
+     "room": "bath",
+     "k": "leak",
+     "at": [
+      7.4,
+      5
+     ],
+     "h": 0.05
+    }
+   ]
+  }
+ ]
+}

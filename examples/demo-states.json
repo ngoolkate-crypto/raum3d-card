@@ -1,0 +1,102 @@
+{
+ "sun.sun": {
+  "state": "above_horizon",
+  "attributes": {
+   "elevation": 30
+  }
+ },
+ "light.living_floor_lamp": {
+  "state": "on",
+  "attributes": {
+   "friendly_name": "Floor lamp",
+   "brightness": 220
+  }
+ },
+ "light.living_shelf": {
+  "state": "on",
+  "attributes": {
+   "friendly_name": "Shelf lamp",
+   "brightness": 160,
+   "rgb_color": [
+    255,
+    170,
+    90
+   ]
+  }
+ },
+ "climate.living": {
+  "state": "heat",
+  "attributes": {
+   "friendly_name": "Radiator",
+   "temperature": 21,
+   "hvac_action": "heating"
+  }
+ },
+ "cover.living_blind": {
+  "state": "open",
+  "attributes": {
+   "friendly_name": "Blind",
+   "current_position": 55
+  }
+ },
+ "media_player.living_tv": {
+  "state": "off",
+  "attributes": {
+   "friendly_name": "TV",
+   "device_class": "tv"
+  }
+ },
+ "light.bedside": {
+  "state": "on",
+  "attributes": {
+   "friendly_name": "Bedside",
+   "brightness": 120
+  }
+ },
+ "light.kitchen_table": {
+  "state": "on",
+  "attributes": {
+   "friendly_name": "Dining lamp",
+   "brightness": 255
+  }
+ },
+ "light.hall": {
+  "state": "off",
+  "attributes": {
+   "friendly_name": "Hall"
+  }
+ },
+ "binary_sensor.front_door": {
+  "state": "off",
+  "attributes": {
+   "friendly_name": "Front door"
+  }
+ },
+ "binary_sensor.bath_leak": {
+  "state": "off",
+  "attributes": {
+   "friendly_name": "Leak sensor"
+  }
+ },
+ "sensor.living_temperature": {
+  "state": "21.3",
+  "attributes": {
+   "friendly_name": "sensor.living_temperature",
+   "unit_of_measurement": "\u00b0C"
+  }
+ },
+ "sensor.living_humidity": {
+  "state": "48",
+  "attributes": {
+   "friendly_name": "sensor.living_humidity",
+   "unit_of_measurement": "%"
+  }
+ },
+ "sensor.bedroom_temperature": {
+  "state": "18.2",
+  "attributes": {
+   "friendly_name": "sensor.bedroom_temperature",
+   "unit_of_measurement": "\u00b0C"
+  }
+ }
+}

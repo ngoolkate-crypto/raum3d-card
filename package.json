@@ -1,0 +1,16 @@
+{
+  "name": "raum3d-card",
+  "version": "0.1.0",
+  "description": "Cosy live 3D room views for Home Assistant, with a WalkMyPlan converter",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@mdi/js": "^7.4.47",
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}

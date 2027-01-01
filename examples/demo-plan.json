@@ -1,0 +1,687 @@
+{
+ "storeyHeightM": 2.5,
+ "rooms": [
+  {
+   "id": 0,
+   "name": "Living room",
+   "center": [
+    2.5,
+    2
+   ]
+  },
+  {
+   "id": 1,
+   "name": "Bedroom",
+   "center": [
+    6.8,
+    2
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Kitchen",
+   "center": [
+    1.8,
+    5.5
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Bath",
+   "center": [
+    7.5,
+    5.5
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Hall",
+   "center": [
+    4.8,
+    5.5
+   ]
+  }
+ ],
+ "walls": [
+  {
+   "id": 1,
+   "from": [
+    0,
+    0
+   ],
+   "to": [
+    9,
+    0
+   ],
+   "thickM": 0.3,
+   "rooms": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": 2,
+   "from": [
+    9,
+    0
+   ],
+   "to": [
+    9,
+    7
+   ],
+   "thickM": 0.3,
+   "rooms": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": 3,
+   "from": [
+    9,
+    7
+   ],
+   "to": [
+    0,
+    7
+   ],
+   "thickM": 0.3,
+   "rooms": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 4,
+   "from": [
+    0,
+    7
+   ],
+   "to": [
+    0,
+    0
+   ],
+   "thickM": 0.3,
+   "rooms": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": 5,
+   "from": [
+    5,
+    0
+   ],
+   "to": [
+    5,
+    4
+   ],
+   "thickM": 0.12,
+   "rooms": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": 6,
+   "from": [
+    0,
+    4
+   ],
+   "to": [
+    9,
+    4
+   ],
+   "thickM": 0.12,
+   "rooms": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": 7,
+   "from": [
+    3.6,
+    4
+   ],
+   "to": [
+    3.6,
+    7
+   ],
+   "thickM": 0.12,
+   "rooms": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": 8,
+   "from": [
+    6,
+    4
+   ],
+   "to": [
+    6,
+    7
+   ],
+   "thickM": 0.12,
+   "rooms": [
+    3,
+    4
+   ]
+  }
+ ],
+ "openings": [
+  {
+   "id": 1,
+   "kind": "window",
+   "wall": 1,
+   "at": [
+    2.5,
+    0
+   ],
+   "widthM": 2.4,
+   "sillM": 0.6,
+   "heightM": 1.5,
+   "style": null,
+   "material": "standard"
+  },
+  {
+   "id": 2,
+   "kind": "window",
+   "wall": 1,
+   "at": [
+    7,
+    0
+   ],
+   "widthM": 1.5,
+   "sillM": 0.9,
+   "heightM": 1.3,
+   "style": null,
+   "material": "standard"
+  },
+  {
+   "id": 3,
+   "kind": "window",
+   "wall": 3,
+   "at": [
+    1.8,
+    7
+   ],
+   "widthM": 1.4,
+   "sillM": 1,
+   "heightM": 1.2,
+   "style": null,
+   "material": "standard"
+  },
+  {
+   "id": 4,
+   "kind": "window",
+   "wall": 2,
+   "at": [
+    9,
+    5.5
+   ],
+   "widthM": 0.8,
+   "sillM": 1.3,
+   "heightM": 0.8,
+   "style": null,
+   "material": "standard"
+  },
+  {
+   "id": 5,
+   "kind": "door",
+   "wall": 3,
+   "at": [
+    4.8,
+    7
+   ],
+   "widthM": 1,
+   "sillM": 0,
+   "heightM": 2.1,
+   "style": "single",
+   "material": "standard"
+  },
+  {
+   "id": 6,
+   "kind": "door",
+   "wall": 6,
+   "at": [
+    4.3,
+    4
+   ],
+   "widthM": 0.9,
+   "sillM": 0,
+   "heightM": 2.05,
+   "style": "single",
+   "material": "standard"
+  },
+  {
+   "id": 7,
+   "kind": "door",
+   "wall": 6,
+   "at": [
+    5.5,
+    4
+   ],
+   "widthM": 0.85,
+   "sillM": 0,
+   "heightM": 2.05,
+   "style": "single",
+   "material": "standard"
+  },
+  {
+   "id": 8,
+   "kind": "door",
+   "wall": 7,
+   "at": [
+    3.6,
+    5.2
+   ],
+   "widthM": 0.85,
+   "sillM": 0,
+   "heightM": 2.05,
+   "style": "single",
+   "material": "standard"
+  },
+  {
+   "id": 9,
+   "kind": "door",
+   "wall": 8,
+   "at": [
+    6,
+    5.2
+   ],
+   "widthM": 0.8,
+   "sillM": 0,
+   "heightM": 2.05,
+   "style": "single",
+   "material": "standard"
+  }
+ ],
+ "fixtures": [
+  {
+   "id": 0,
+   "kind": "sofa",
+   "at": [
+    2.5,
+    3.35
+   ],
+   "rotDeg": 0,
+   "widthM": 2.3,
+   "depthM": 0.95,
+   "heightM": 0.82,
+   "elevationM": null,
+   "color": "#8f9c8a"
+  },
+  {
+   "id": 1,
+   "kind": "rug",
+   "at": [
+    2.5,
+    2.1
+   ],
+   "rotDeg": 0,
+   "widthM": 2.4,
+   "depthM": 1.7,
+   "heightM": null,
+   "elevationM": null,
+   "color": null
+  },
+  {
+   "id": 2,
+   "kind": "table",
+   "at": [
+    2.5,
+    2.15
+   ],
+   "rotDeg": 0,
+   "widthM": 1.1,
+   "depthM": 0.6,
+   "heightM": 0.42,
+   "elevationM": null,
+   "color": null
+  },
+  {
+   "id": 3,
+   "kind": "closet",
+   "at": [
+    0.5,
+    2
+   ],
+   "rotDeg": 270,
+   "widthM": 1.8,
+   "depthM": 0.42,
+   "heightM": 0.45,
+   "elevationM": null,
+   "color": null
+  },
+  {
+   "id": 4,
+   "kind": "tv",
+   "at": [
+    0.24,
+    2
+   ],
+   "rotDeg": 270,
+   "widthM": 1.3,
+   "depthM": 0.1,
+   "heightM": 0.75,
+   "elevationM": 0.65,
+   "color": null
+  },
+  {
+   "id": 5,
+   "kind": "plant",
+   "at": [
+    4.5,
+    0.6
+   ],
+   "rotDeg": 0,
+   "widthM": 0.45,
+   "depthM": 0.45,
+   "heightM": 1.1,
+   "elevationM": null,
+   "color": null
+  },
+  {
+   "id": 6,
+   "kind": "shelf",
+   "at": [
+    4.7,
+    2
+   ],
+   "rotDeg": 90,
+   "widthM": 1.2,
+   "depthM": 0.34,
+   "heightM": 1.9,
+   "elevationM": null,
+   "color": null
+  },
+  {
+   "id": 7,
+   "kind": "radiator",
+   "at": [
+    2.5,
+    0.25
+   ],
+   "rotDeg": 180,
+   "widthM": 1.8,
+   "depthM": 0.12,
+   "heightM": 0.45,
+   "elevationM": 0.1,
+   "color": null
+  },
+  {
+   "id": 8,
+   "kind": "bed",
+   "at": [
+    7.2,
+    2.7
+   ],
+   "rotDeg": 0,
+   "widthM": 1.6,
+   "depthM": 2.05,
+   "heightM": null,
+   "elevationM": null,
+   "color": null
+  },
+  {
+   "id": 9,
+   "kind": "wardrobe",
+   "at": [
+    5.4,
+    1.9
+   ],
+   "rotDeg": 270,
+   "widthM": 2,
+   "depthM": 0.6,
+   "heightM": 2.2,
+   "elevationM": null,
+   "color": null
+  },
+  {
+   "id": 10,
+   "kind": "dresser",
+   "at": [
+    6.1,
+    3.68
+   ],
+   "rotDeg": 0,
+   "widthM": 0.45,
+   "depthM": 0.4,
+   "heightM": 0.5,
+   "elevationM": null,
+   "color": null
+  },
+  {
+   "id": 11,
+   "kind": "dresser",
+   "at": [
+    8.3,
+    3.68
+   ],
+   "rotDeg": 0,
+   "widthM": 0.45,
+   "depthM": 0.4,
+   "heightM": 0.5,
+   "elevationM": null,
+   "color": null
+  },
+  {
+   "id": 12,
+   "kind": "rug",
+   "at": [
+    7.2,
+    1.3
+   ],
+   "rotDeg": 0,
+   "widthM": 2,
+   "depthM": 1.2,
+   "heightM": null,
+   "elevationM": null,
+   "color": "#b9a99a"
+  },
+  {
+   "id": 13,
+   "kind": "counter",
+   "at": [
+    1.7,
+    6.5
+   ],
+   "rotDeg": 0,
+   "widthM": 2.8,
+   "depthM": 0.62,
+   "heightM": 0.9,
+   "elevationM": null,
+   "color": "#e7ece6"
+  },
+  {
+   "id": 14,
+   "kind": "fridge",
+   "at": [
+    0.5,
+    4.45
+   ],
+   "rotDeg": 180,
+   "widthM": 0.6,
+   "depthM": 0.62,
+   "heightM": 1.9,
+   "elevationM": null,
+   "color": null
+  },
+  {
+   "id": 15,
+   "kind": "sink",
+   "at": [
+    1.8,
+    6.5
+   ],
+   "rotDeg": 0,
+   "widthM": 0.55,
+   "depthM": 0.42,
+   "heightM": 0.06,
+   "elevationM": 0.87,
+   "color": null
+  },
+  {
+   "id": 16,
+   "kind": "table",
+   "at": [
+    1.6,
+    5.1
+   ],
+   "rotDeg": 0,
+   "widthM": 1.2,
+   "depthM": 0.75,
+   "heightM": 0.75,
+   "elevationM": null,
+   "color": null
+  },
+  {
+   "id": 17,
+   "kind": "chair",
+   "at": [
+    1.2,
+    4.5
+   ],
+   "rotDeg": 180,
+   "widthM": 0.45,
+   "depthM": 0.48,
+   "heightM": 0.85,
+   "elevationM": null,
+   "color": null
+  },
+  {
+   "id": 18,
+   "kind": "chair",
+   "at": [
+    2,
+    4.5
+   ],
+   "rotDeg": 180,
+   "widthM": 0.45,
+   "depthM": 0.48,
+   "heightM": 0.85,
+   "elevationM": null,
+   "color": null
+  },
+  {
+   "id": 19,
+   "kind": "chair",
+   "at": [
+    1.2,
+    5.65
+   ],
+   "rotDeg": 0,
+   "widthM": 0.45,
+   "depthM": 0.48,
+   "heightM": 0.85,
+   "elevationM": null,
+   "color": null
+  },
+  {
+   "id": 20,
+   "kind": "chair",
+   "at": [
+    2,
+    5.65
+   ],
+   "rotDeg": 0,
+   "widthM": 0.45,
+   "depthM": 0.48,
+   "heightM": 0.85,
+   "elevationM": null,
+   "color": null
+  },
+  {
+   "id": 21,
+   "kind": "pendantlamp",
+   "at": [
+    1.6,
+    5.1
+   ],
+   "rotDeg": 0,
+   "widthM": 0.42,
+   "depthM": 0.42,
+   "heightM": null,
+   "elevationM": null,
+   "color": null
+  },
+  {
+   "id": 22,
+   "kind": "shower",
+   "at": [
+    8.3,
+    6.3
+   ],
+   "rotDeg": 0,
+   "widthM": 0.95,
+   "depthM": 0.95,
+   "heightM": null,
+   "elevationM": null,
+   "color": null
+  },
+  {
+   "id": 23,
+   "kind": "toilet",
+   "at": [
+    6.5,
+    6.4
+   ],
+   "rotDeg": 0,
+   "widthM": 0.4,
+   "depthM": 0.62,
+   "heightM": null,
+   "elevationM": null,
+   "color": null
+  },
+  {
+   "id": 24,
+   "kind": "sink",
+   "at": [
+    7.4,
+    4.35
+   ],
+   "rotDeg": 180,
+   "widthM": 0.7,
+   "depthM": 0.45,
+   "heightM": 0.1,
+   "elevationM": 0.8,
+   "color": null
+  },
+  {
+   "id": 25,
+   "kind": "dresser",
+   "at": [
+    5.75,
+    6.2
+   ],
+   "rotDeg": 90,
+   "widthM": 1,
+   "depthM": 0.35,
+   "heightM": 0.85,
+   "elevationM": null,
+   "color": null
+  },
+  {
+   "id": 26,
+   "kind": "rug",
+   "at": [
+    4.8,
+    6.1
+   ],
+   "rotDeg": 0,
+   "widthM": 0.8,
+   "depthM": 1.3,
+   "heightM": null,
+   "elevationM": null,
+   "color": "#6d6a63"
+  }
+ ],
+ "stairs": []
+}
