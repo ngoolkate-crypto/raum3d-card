@@ -1,0 +1,12 @@
+name: Bug report
+description: Something does not work
+labels: [bug]
+body:
+  - type: textarea
+    attributes: { label: What happened, description: "What did you do, what did you expect, what did you see?" }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Versions, placeholder: "Card 0.1.0, Home Assistant 2026.12, iPhone app" }
+    validations: { required: true }
+  - type: markdown
+    attributes: { value: "Please do not post your real house file. It shows the floor plan of your home. Check first whether the example home has the same problem." }

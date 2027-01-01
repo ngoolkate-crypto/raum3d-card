@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" data-mood="evening">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Raum 3D Card for Home Assistant</title>
+<meta name="description" content="Live 3D room views for your Home Assistant dashboard. Try the example home in the browser.">
+<meta property="og:title" content="Raum 3D Card for Home Assistant"><meta property="og:description" content="Live 3D room views for your dashboard."><meta property="og:image" content="images/hero.png">
+<style>
+:root{--ink:#33291f;--soft:#6b5b4b;--paper:#f8f1e6;--panel:#fffaf2;--line:#e3d4bf;--acc:#a8561f;--on:#fff}
+[data-mood=evening],[data-mood=night]{--ink:#f8ecdd;--soft:#cdb9ab;--paper:#2b2431;--panel:#382e3b;--line:#54434c;--acc:#ffb566;--on:#2b1c10}
+[data-mood=night]{--paper:#181a27;--panel:#232536;--line:#383a50}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 ui-rounded,"SF Pro Rounded","Segoe UI",system-ui,sans-serif;transition:background .9s,color .9s}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+header.w{display:flex;align-items:center;gap:12px;padding-block:18px}header b{font-size:18px}header nav{margin-left:auto;display:flex;gap:8px;align-items:center}
+a{color:var(--acc)}a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:8px}
+.lang{display:flex;border:1px solid var(--line);border-radius:22px;padding:3px}.lang button{font:600 14px/1 inherit;font-family:inherit;min-width:44px;height:38px;border:0;border-radius:18px;background:none;color:inherit;cursor:pointer}.lang button[aria-pressed=true]{background:var(--acc);color:var(--on)}
+h1{font-size:clamp(34px,6.2vw,62px);line-height:1.06;letter-spacing:-.025em;font-weight:700;margin:26px 0 14px;max-width:15ch;text-wrap:balance}
+h2{font-size:clamp(25px,3.6vw,36px);line-height:1.15;letter-spacing:-.015em;margin:0 0 12px;text-wrap:balance}h3{font-size:18px;margin:0 0 4px}
+p{margin:0 0 14px;max-width:62ch}.lead{font-size:19px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:24px;background:var(--acc);color:var(--on);font-weight:650;text-decoration:none}.btn.s{background:none;color:var(--ink);border:1px solid var(--line)}.row{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 30px}
+#demo{height:min(640px,82svh);border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}#demo>p{padding:30px}
+.cap{font-size:15px;color:var(--soft);margin-top:12px}
+section{padding-block:60px 0}.two{display:grid;gap:30px 48px;align-items:center}img{max-width:100%;height:auto;display:block;border-radius:18px}
+dl{display:grid;gap:22px 48px;margin:24px 0 0}dt{font-weight:650}dd{margin:2px 0 0;color:var(--soft)}
+ol{padding-left:1.3em;max-width:66ch}li{margin-bottom:10px}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;overflow:auto;font-size:15px;line-height:1.5}code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92em}
+.note{border:1px solid var(--line);background:var(--panel);border-radius:16px;padding:18px 20px}.note p:last-child{margin:0}
+footer.w{margin-top:70px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--soft);font-size:15px}
+html[lang=en] [data-l=de],html[lang=de] [data-l=en]{display:none}
+@media(min-width:820px){.two{grid-template-columns:1fr 1fr}dl{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="w"><b>Raum 3D Card</b><nav><div class="lang" role="group" aria-label="Language"><button data-set="en" aria-pressed="true">EN</button><button data-set="de" aria-pressed="false">DE</button></div></nav></header>
+<main class="w">
+<h1><span data-l="en">Your home on the dashboard, room by room</span><span data-l="de">Dein Zuhause im Dashboard, Raum für Raum</span></h1>
+<p class="lead"><span data-l="en">A card for Home Assistant that shows your rooms in 3D. When a lamp is on at home, it glows here too.</span><span data-l="de">Eine Karte für Home Assistant, die deine Räume in 3D zeigt. Brennt zu Hause eine Lampe, leuchtet sie auch hier.</span></p>
+<div class="row"><a class="btn" href="#install"><span data-l="en">Install the card</span><span data-l="de">Karte installieren</span></a><a class="btn s" href="https://github.com/ngoolkate-crypto/raum3d-card"><span data-l="en">View the code</span><span data-l="de">Zum Quellcode</span></a></div>
+<div id="demo"><p><span data-l="en">The example home is loading.</span><span data-l="de">Das Beispielhaus wird geladen.</span></p></div>
+<p class="cap"><span data-l="en">Try it: tap a room, switch the lamps, turn the view with one finger. The button at the top right changes the time of day. This home and its devices are invented.</span><span data-l="de">Probier es aus: Raum antippen, Lampen schalten, Ansicht mit einem Finger drehen. Der Knopf oben rechts ändert die Tageszeit. Haus und Geräte sind erfunden.</span></p>
+
+<section class="two"><div><h2><span data-l="en">It follows the sun</span><span data-l="de">Sie folgt der Sonne</span></h2><p><span data-l="en">Bright by day, warm in the evening, dark at night. Lamps show their real colour and brightness, and their light stays in the room they stand in.</span><span data-l="de">Tags hell, abends warm, nachts dunkel. Lampen zeigen ihre echte Farbe und Helligkeit, und ihr Licht bleibt in dem Raum, in dem sie stehen.</span></p></div><img src="images/day-night.png" width="1200" height="900" loading="lazy" alt="The example home by day and at night with lamps on"></section>
+
+<section><h2><span data-l="en">What you can do with it</span><span data-l="de">Was du damit machen kannst</span></h2>
+<dl>
+<div><dt><span data-l="en">Look into one room</span><span data-l="de">In einen Raum schauen</span></dt><dd><span data-l="en">Walls facing you drop away while you turn it, so you always see inside.</span><span data-l="de">Wände auf deiner Seite verschwinden beim Drehen, du siehst also immer hinein.</span></dd></div>
+<div><dt><span data-l="en">Switch lamps in place</span><span data-l="de">Lampen direkt schalten</span></dt><dd><span data-l="en">Tap to switch, hold for colour and brightness.</span><span data-l="de">Tippen schaltet, langes Drücken öffnet Farbe und Helligkeit.</span></dd></div>
+<div><dt><span data-l="en">See what is open</span><span data-l="de">Sehen, was offen ist</span></dt><dd><span data-l="en">Blinds, doors and the garage move with their state. Tapping them only opens the details, so nothing moves by accident.</span><span data-l="de">Jalousien, Türen und Garage bewegen sich mit ihrem Zustand. Antippen öffnet nur die Details, es fährt also nichts aus Versehen.</span></dd></div>
+<div><dt><span data-l="en">Notice a leak</span><span data-l="de">Wasser bemerken</span></dt><dd><span data-l="en">A leak sensor turns its room red in the overview.</span><span data-l="de">Ein Wassersensor färbt seinen Raum in der Übersicht rot.</span></dd></div>
+</dl></section>
+
+<section class="two"><img src="images/plan-to-3d.png" width="1200" height="900" loading="lazy" alt="Floor plan lines of the example home beside the finished 3D view"><div><h2><span data-l="en">From floor plan to 3D</span><span data-l="de">Vom Grundriss zu 3D</span></h2><p><span data-l="en">The converter reads a WalkMyPlan floor plan and works out rooms, walls, doors, windows and furniture. You add which device stands where.</span><span data-l="de">Der Umwandler liest einen Grundriss aus WalkMyPlan und ermittelt Räume, Wände, Türen, Fenster und Möbel. Du ergänzt, welches Gerät wo steht.</span></p><p><span data-l="en">There is no visual editor: the home is described in a JSON file, so you should be comfortable editing one.</span><span data-l="de">Einen grafischen Editor gibt es nicht. Das Haus steht in einer JSON-Datei, die du selbst bearbeiten können solltest.</span></p></div></section>
+
+<section id="install"><h2><span data-l="en">Install the card</span><span data-l="de">Karte installieren</span></h2>
+<ol data-l="en"><li>In Home Assistant open <b>Settings → Marketplace</b> (HACS before 2026.11) and add <code>ngoolkate-crypto/raum3d-card</code> as a custom repository of type <b>Dashboard</b>.</li><li>Install <b>Raum 3D Card</b> and reload the page.</li><li>Create your house file with the converter. The <a href="https://github.com/ngoolkate-crypto/raum3d-card/blob/main/docs/format.md">format guide</a> lists every field.</li><li>Add the card to a view of type <b>Panel</b>:</li></ol>
+<ol data-l="de"><li>In Home Assistant <b>Einstellungen → Marketplace</b> öffnen (vor 2026.11: HACS) und <code>ngoolkate-crypto/raum3d-card</code> als eigenes Repository vom Typ <b>Dashboard</b> hinzufügen.</li><li><b>Raum 3D Card</b> installieren und die Seite neu laden.</li><li>Die Hausdatei mit dem Umwandler erstellen. Alle Felder stehen in der <a href="https://github.com/ngoolkate-crypto/raum3d-card/blob/main/docs/format.md">Formatbeschreibung</a> (englisch).</li><li>Die Karte in eine Ansicht vom Typ <b>Panel</b> einfügen:</li></ol>
+<pre><code>type: custom:raum3d-card
+house:
+  floors: [ … ]   # house.json</code></pre>
+<div class="note"><p data-l="en"><b>Keep your floor plan private.</b> The house file shows the rooms, doors and windows of your home. Paste it into the card, where it stays behind your login. Files under <code>/local/</code> can be opened without signing in.</p><p data-l="de"><b>Halte deinen Grundriss privat.</b> Die Hausdatei zeigt Räume, Türen und Fenster deines Hauses. Füge sie in die Karte ein, dann bleibt sie hinter deiner Anmeldung. Dateien unter <code>/local/</code> lassen sich ohne Anmeldung öffnen.</p></div>
+</section>
+</main>
+<footer class="w"><span data-l="en">MIT licence. Built with three.js. Not affiliated with Home Assistant or WalkMyPlan.</span><span data-l="de">MIT-Lizenz. Gebaut mit three.js. Kein Bezug zu Home Assistant oder WalkMyPlan.</span></footer>
+<script type="module">
+import { mount } from "./assets/demo.js";
+const root = document.documentElement, box = document.getElementById("demo"); let card;
+const moods = () => { root.dataset.mood = card._mode === "auto" ? "day" : card._mode; };
+function lang(l) { root.lang = l; document.querySelectorAll("[data-set]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.set === l)); card = mount(box, { lang: l, mode: card?._mode ?? "evening" }); }
+document.querySelectorAll("[data-set]").forEach((b) => (b.onclick = () => lang(b.dataset.set)));
+box.addEventListener("click", () => setTimeout(moods)); 
+lang((navigator.language || "en").startsWith("de") ? "de" : "en"); moods();
+</script>
+</body></html>
