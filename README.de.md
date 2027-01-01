@@ -14,7 +14,7 @@ Brennt zu Hause eine Lampe, leuchtet sie auch in der Karte. Tippe einen Raum an,
 
 *Alle Bilder zeigen ein erfundenes Beispielhaus.*
 
-<img src="docs/images/demo.gif" align="right" width="300" alt="Wohnzimmer öffnen, drehen und eine Lampe schalten">
+<p align="center"><img src="docs/images/demo.gif" width="380" alt="Wohnzimmer öffnen, drehen und eine Lampe schalten"></p>
 
 ## Was sie kann
 
@@ -24,8 +24,6 @@ Brennt zu Hause eine Lampe, leuchtet sie auch in der Karte. Tippe einen Raum an,
 - Die Stimmung folgt der Sonne: tags hell, abends warm, nachts dunkel.
 - Tippen schaltet eine Lampe, langes Drücken öffnet die Details. Alles andere öffnet nur die Details, es fährt also keine Jalousie und kein Garagentor aus Versehen.
 - Solange sich nichts ändert, wird nichts neu gezeichnet. Deutsch und Englisch.
-
-<br clear="right">
 
 ![Wohnzimmer am Tag, Schlafzimmer am Abend, Küche in der Nacht](docs/images/rooms.png)
 

@@ -18,7 +18,7 @@ When a lamp is on at home, it glows in the card too. Tap a room to look inside, 
 
 *All pictures show an invented example home.*
 
-<img src="docs/images/demo.gif" align="right" width="300" alt="Opening the living room, turning it and switching a lamp">
+<p align="center"><img src="docs/images/demo.gif" width="380" alt="Opening the living room, turning it and switching a lamp"></p>
 
 ## What it does
 
@@ -28,8 +28,6 @@ When a lamp is on at home, it glows in the card too. Tap a room to look inside, 
 - The mood follows the sun: bright by day, warm in the evening, dark at night.
 - Tap a lamp to switch it, hold it for details. Everything else only opens its details, so no blind or garage moves by accident.
 - Nothing is drawn while nothing changes. English and German.
-
-<br clear="right">
 
 ![Living room by day, bedroom in the evening, kitchen at night](docs/images/rooms.png)
 
